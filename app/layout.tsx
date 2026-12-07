@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
+import { GoogleTagManager } from "@next/third-parties/google";
 import "lenis/dist/lenis.css";
 import "./globals.css";
 import { profile, socials } from "@/data/portfolio";
@@ -44,6 +45,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
 
   return (
     <html lang="en" style={themeStyle} className={`${geistSans.variable} ${geistMono.variable} antialiased`}>
+      <GoogleTagManager gtmId="GTM-KNCDQK83" />
       <body className="font-sans">
         {children}
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(person) }} />
