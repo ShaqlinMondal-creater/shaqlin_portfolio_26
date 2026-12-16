@@ -8,7 +8,7 @@ export const profile = {
   email: "shaqlinmondal8905@gmail.com",
   phone: "+91 8597148785",
   phoneHref: "tel:+918597148785",
-  years: "2.5+",
+  years: "3+",
   cv: "/Shaqlin_Mondal_Resume.pdf",
   github: "https://github.com/ShaqlinMondal-creater",
   linkedin: "https://www.linkedin.com/in/shaqlin2021",
