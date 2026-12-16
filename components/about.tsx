@@ -58,7 +58,7 @@ export function About() {
             className="portrait-frame overflow-hidden rounded-[28px] border border-white/10 bg-shot"
           >
             <Image
-              src="/portrait.jpg"
+              src="/portrait.png"
               alt="Shaqlin Mondal"
               width={699}
               height={750}
